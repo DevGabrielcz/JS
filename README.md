@@ -82,4 +82,4 @@ const euroToday = 5.5;
   *"Conversão simples, resultado preciso!"* 💰
 </div>
 
-**🔗 Demo:** Clique aqui para testar: https://devgabrielcz.github.io/JS/
+**🔗 Demo:** Clique aqui para testar: https://devgabrielcz.github.io/ConvetAI-/
