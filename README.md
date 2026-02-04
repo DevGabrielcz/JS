@@ -74,11 +74,6 @@ const euroToday = 5.5;
 🐱 [GitHub](https://github.com/DevGabrielcz)  
 💼 Desenvolvedor Front-end em formação
 
-## **📄 Licença**
-
-Este projeto está sob a licença MIT.
-
----
 
 <div align="center">
   
@@ -87,4 +82,4 @@ Este projeto está sob a licença MIT.
   *"Conversão simples, resultado preciso!"* 💰
 </div>
 
-**🔗 Demo:** [Clique aqui para testar](#) *(adicione o link depois)*
+**🔗 Demo:** Clique aqui para testar: https://devgabrielcz.github.io/JS/
