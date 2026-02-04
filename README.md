@@ -1,5 +1,3 @@
-Você está certo! Vou corrigir o README removendo as imagens que não funcionam e deixando mais simples:
-
 # **💱 Conversor de Moedas - ConverteAI!**
 
 Um conversor de moedas simples e elegante feito com **HTML, CSS e JavaScript puro**.
